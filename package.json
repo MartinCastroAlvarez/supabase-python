@@ -1,0 +1,15 @@
+{
+  "name": "supabase-python",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "poetry run ruff check . && poetry run ruff format --check .",
+    "dev": "npx supabase start",
+    "stop": "npx supabase stop",
+    "migrate": "npx supabase db reset",
+    "test": "poetry run python app.py"
+  },
+  "devDependencies": {
+    "supabase": "^2.0.0"
+  }
+}

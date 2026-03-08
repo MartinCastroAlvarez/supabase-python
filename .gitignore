@@ -1,0 +1,31 @@
+# Environment and secrets (except .env — committed for this sample; see README)
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+
+# Python
+.venv
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
